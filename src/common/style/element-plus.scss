@@ -1,0 +1,14 @@
+.el-notification {
+  --el-notification-padding: 10px !important;
+  .el-notification__group {
+    flex: auto;
+    .el-notification__closeBtn {
+      top: 5px;
+      right: 0;
+    }
+  }
+}
+
+.el-select {
+  width: 100%;
+}
